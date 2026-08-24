@@ -1,0 +1,17 @@
+# Локальные настройки инструментов / local tool settings
+.claude/
+.vscode/
+.idea/
+
+# Артефакты упаковки / packaging artifacts
+*.zip
+*.crx
+*.pem
+
+# Служебные файлы ОС / OS cruft
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]

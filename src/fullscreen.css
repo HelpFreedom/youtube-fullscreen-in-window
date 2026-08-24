@@ -1,0 +1,70 @@
+/*
+ * YouTube: Fullscreen Within the Window
+ * Copyright (C) 2026 Black Triangle
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ */
+
+/*
+ * fullscreen.css — стили «полноэкранного режима в рамках окна».
+ * Классы навешивают page-hook.js и frame-bridge.js.
+ */
+
+/* Страница за развёрнутым плеером не должна прокручиваться —
+   так же, как в настоящем полноэкранном режиме. */
+html.ywf-fs-root,
+html.ywf-fs-root > body {
+  overflow: hidden !important;
+}
+
+/* Элемент, развёрнутый на всё окно: сам плеер или <iframe> со встроенным
+   плеером. Для <html> правило не нужно — он и так занимает всё окно. */
+.ywf-fs-element:not(html) {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: #000 !important;
+  z-index: 2147483647 !important;
+}
+
+/* Предки развёрнутого iframe: снимаем всё, что превращает элемент в контейнер
+   для position: fixed или обрезает потомков — иначе плеер останется внутри
+   своего блока вместо всего окна. */
+.ywf-fs-ancestor {
+  transform: none !important;
+  perspective: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  mask: none !important;
+  clip-path: none !important;
+  contain: none !important;
+  content-visibility: visible !important;
+  will-change: auto !important;
+  isolation: auto !important;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+  z-index: auto !important;
+}

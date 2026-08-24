@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "YouTube: Fullscreen Within the Window",
+    "description": "Extension name shown in Chrome."
+  },
+  "extDescription": {
+    "message": "Makes the YouTube player's fullscreen button fill the Chrome window instead of switching to system fullscreen.",
+    "description": "Extension description shown in Chrome."
+  }
+}
