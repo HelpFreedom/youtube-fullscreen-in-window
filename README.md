@@ -2,6 +2,13 @@
 
 **Русский** · [English](README.en.md)
 
+<p>
+  <a href="https://www.youtube.com/@Black_Triangle"><img src=".github/channels/youtube.svg" alt="YouTube · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://t.me/black_triangle_tg"><img src=".github/channels/telegram.svg" alt="Telegram · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://max.ru/black_triangle_tg"><img src=".github/channels/max.svg" alt="MAX · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://vkvideo.ru/@club236684424"><img src=".github/channels/vk-video.svg" alt="VK Видео · Чёрный Треугольник" width="132" height="36"></a>
+</p>
+
 Расширение для Chrome. Кнопка «На весь экран» в плеере YouTube больше не переводит
 браузер в системный полноэкранный режим — видео разворачивается на всё окно Chrome,
 а вкладки, адресная строка и панель задач остаются на месте.
